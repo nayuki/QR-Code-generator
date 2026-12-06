@@ -31,6 +31,10 @@ Manual parameters:
 
 More information about QR Code technology and this library's design can be found on the project home page.
 
+Run it now:
+
+[![Run now on env.now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/nayuki/QR-Code-generator?entrypoint=python/qrcodegen-demo.py)
+
 
 Examples
 --------
